@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /CP/
+Sitemap: https://saveyourmoney.github.io/sitemap.xml

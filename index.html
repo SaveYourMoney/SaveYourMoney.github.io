@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>احفظ مالك | Save Your Money — ادّخر بالذهب بأسعار حيّة</title>
+<meta name="description" content="احفظ مالك: تطبيق للادّخار بالذهب بأسعار حيّة من البورصات العالمية. اشترِ بأي مبلغ، احفظ ذهبك في الخزنة الآمنة، وبِع متى شئت. | Save Your Money: save in gold with live global prices.">
+<meta name="theme-color" content="#0b1f17">
+<link rel="canonical" href="https://saveyourmoney.github.io/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="احفظ مالك | Save Your Money">
+<meta property="og:description" content="ادّخر بالذهب بأسعار حيّة من البورصات العالمية — Save in gold with live global prices.">
+<meta property="og:image" content="https://saveyourmoney.github.io/assets/og-image.png">
+<meta property="og:url" content="https://saveyourmoney.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ar" href="https://saveyourmoney.github.io/">
+<link rel="alternate" hreflang="en" href="https://saveyourmoney.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"احفظ مالك / Save Your Money","operatingSystem":"ANDROID","applicationCategory":"FinanceApplication","inLanguage":["ar","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://saveyourmoney.github.io/"}</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i="skip">تخطَّ إلى المحتوى</a>
+<div class="ann" id="ann" hidden></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="38" height="38"><span data-i="brand">احفظ مالك</span></a>
+  <nav>
+    <a href="#features" data-i="nav_features">المميزات</a>
+    <a href="#how" data-i="nav_how">كيف يعمل</a>
+    <a href="#faq" data-i="nav_faq">أسئلة شائعة</a>
+    <a href="#download" class="keep" data-i="nav_download">تحميل</a>
+    <button class="lang" id="langBtn" type="button" aria-label="Language">English</button>
+  </nav>
+</div></header>
+
+<main id="main">
+<div class="hero" id="top"><div class="wrap">
+  <img class="logo-big" src="assets/logo.png" alt="" width="150" height="150">
+  <h1 data-i="brand">احفظ مالك</h1>
+  <div class="sub" data-i="sub">Save Your Money</div>
+  <p class="tag" data-i="tag"></p>
+  <div class="chips" id="chips"></div>
+  <div class="cta">
+    <a class="btn gold" href="#download" data-i="cta_dl">⬇ حمّل التطبيق</a>
+    <a class="btn ghost" href="#features" data-i="cta_more">اعرف المزيد</a>
+  </div>
+</div></div>
+
+<div class="ticker reveal" aria-live="polite">
+  <div class="top"><span class="dot" id="tdot"></span><b data-i="t_title">سعر الذهب العالمي المباشر</b><span class="chg" id="tchg"></span></div>
+  <div class="tgrid">
+    <div class="tcell big"><small data-i="t_oz">الأونصة (XAU/USD)</small><strong id="p_oz">—</strong></div>
+    <div class="tcell"><small data-i="t_24">جرام عيار 24 (USD)</small><strong id="p_24">—</strong></div>
+    <div class="tcell"><small data-i="t_21">جرام عيار 21 (USD)</small><strong id="p_21">—</strong></div>
+    <div class="tcell"><small data-i="t_18">جرام عيار 18 (USD)</small><strong id="p_18">—</strong></div>
+  </div>
+  <div class="calc">
+    <label for="calcIn" data-i="calc_l">كم جرام أحصل عليه بمبلغ</label>
+    <input id="calcIn" type="number" inputmode="decimal" min="0" value="100" aria-label="USD">
+    <span>USD ≈</span><output id="calcOut">—</output>
+  </div>
+  <p class="tnote" data-i="t_note"></p>
+</div>
+
+<section id="features"><div class="wrap">
+  <div class="sec-h reveal"><h2 data-i="f_h">لماذا احفظ مالك؟</h2><p data-i="f_p"></p></div>
+  <div class="fgrid" id="fgrid"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-h reveal"><h2 data-i="h_h">ابدأ في 4 خطوات</h2></div>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section id="karats"><div class="wrap">
+  <div class="sec-h reveal"><h2 data-i="k_h">العيارات وأسعارها</h2><p data-i="k_p"></p></div>
+  <div class="reveal" style="overflow-x:auto"><table class="ktable">
+    <thead><tr><th data-i="k_k">العيار</th><th data-i="k_pur">نقاء الذهب</th><th data-i="k_g">سعر الجرام (USD)</th></tr></thead>
+    <tbody id="ktb"></tbody>
+  </table></div>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <div class="sec-h reveal"><h2 data-i="d_h">حمّل التطبيق</h2><p data-i="d_p"></p></div>
+  <div class="dl-grid" id="dlgrid"></div>
+  <div class="note reveal" data-i="d_note"></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-h reveal"><h2 data-i="q_h">الأسئلة الشائعة</h2></div>
+  <div class="faq reveal">
+    <input class="faq-q" id="faqSearch" type="search" data-ph="q_search" placeholder="🔍">
+    <div id="faqList"></div>
+    <div class="faq-none" id="faqNone" hidden data-i="q_none">لا توجد نتائج.</div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="brand" style="justify-content:center"><img src="assets/logo.png" alt="" width="38" height="38"><span data-i="brand">احفظ مالك</span></div>
+  <div class="links">
+    <a href="privacy.html" data-i="f_privacy">سياسة الخصوصية والشروط</a>
+    <a href="privacy.html#delete-account" data-i="f_delete">حذف الحساب</a>
+    <a href="CP/" data-i="f_cp">لوحة التحكم</a>
+  </div>
+  <p style="font-size:.85rem" data-i="f_risk"></p>
+  <p style="font-size:.82rem;margin-top:8px">© <span id="yr"></span> <span data-i="brand">احفظ مالك</span></p>
+  <p class="byline" dir="ltr"><a href="https://2mzya.github.io/" target="_blank" rel="noopener">BY MOHAMAD ZAHIR</a></p>
+</div></footer>
+
+<script>
+const PLAY='https://play.google.com/store/apps/details?id=com.mz.saveyourmoney';
+const PROJECT='saveyourmoney-26';
+const D={
+ar:{
+ skip:'تخطَّ إلى المحتوى',brand:'احفظ مالك',sub:'Save Your Money',
+ nav_features:'المميزات',nav_how:'كيف يعمل',nav_faq:'أسئلة شائعة',nav_download:'تحميل',
+ tag:'ادّخر بالذهب بأسعار حيّة من البورصات العالمية. اشترِ بأي مبلغ، احفظ ذهبك في الخزنة الآمنة، وبِع متى شئت.',
+ chips:['📈 أسعار حيّة','🛡️ خزنة آمنة','💱 جنيه · دولار · ريال · درهم','🌐 عربي وEnglish','🔔 إشعارات فورية'],
+ cta_dl:'⬇ حمّل التطبيق',cta_more:'اعرف المزيد',
+ t_title:'سعر الذهب العالمي المباشر',t_oz:'الأونصة (XAU/USD)',t_24:'جرام عيار 24 (USD)',t_21:'جرام عيار 21 (USD)',t_18:'جرام عيار 18 (USD)',
+ calc_l:'كم جرام أحصل عليه بمبلغ',t_note:'أسعار مرجعية للسوق العالمي (بدون هامش التطبيق). الأسعار الفعلية للشراء والبيع داخل التطبيق تتضمن هامشاً تحدده الإدارة وتُحسب بعملتك.',
+ live:'مباشر',offline:'الاتصال متقطّع',
+ f_h:'لماذا احفظ مالك؟',f_p:'كل ما تحتاجه لادّخار ذهبك بثقة، من الهاتف.',
+ feats:[
+  ['📈','أسعار حيّة من الأسواق العالمية','سعر الأونصة العالمي يُجلب لحظياً ويُحوَّل إلى الجرام بعملتك: جنيه سوداني، دولار، ريال سعودي، درهم إماراتي أو جنيه مصري.'],
+  ['🪙','اشترِ بأي مبلغ','اكتب المبلغ أو عدد الجرامات، ويُحسب لك الذهب بدقة قبل التأكيد. سعر واضح وشفاف.'],
+  ['🛡️','الخزنة الآمنة والمحفظة','احفظ ذهبك في خزنة آمنة قابلة للسحب الفعلي، أو في محفظتك الرقمية للبيع السريع.'],
+  ['🧾','تحويل بنكي بإيصال','حوّل إلى حساب المنصة وأرفق صورة الإيصال، وتتم مراجعة طلبك وتحديث رصيدك فور التأكيد.'],
+  ['💰','بِع متى شئت','حوّل رصيدك إلى نقد بسعر البيع الحالي واستلم المبلغ في حسابك البنكي أو محفظتك.'],
+  ['🚚','سحب الذهب فعلياً','اطلب تسليم ذهبك سبائك فعلية من الخزنة وفق الحد الأدنى وشروط التسليم.'],
+  ['🔔','إشعارات فورية','تعرف لحظة قبول طلبك أو أي ملاحظة من الإدارة عبر إشعارات الهاتف.'],
+  ['🌐','عربي وEnglish','واجهة كاملة باللغتين مع اتجاه الكتابة الصحيح، وبدّل اللغة في أي وقت.'],
+  ['🔐','حسابك محمي','تسجيل دخول بالبريد أو Google، وقواعد صارمة تمنع أي تعديل على رصيدك من الجهاز.']
+ ],
+ h_h:'ابدأ في 4 خطوات',
+ steps:[['أنشئ حسابك','سجّل بالبريد الإلكتروني أو Google وأكمل بياناتك.'],['اختر ما تشتري','حدّد العملة والمبلغ أو الجرامات ومكان الحفظ.'],['حوّل وأرفق الإيصال','حوّل إلى أحد حسابات المنصة وارفع صورة الإيصال.'],['استلم ذهبك','بعد المراجعة يظهر الذهب في رصيدك وتصلك إشعار.']],
+ k_h:'العيارات وأسعارها',k_p:'التداول داخل التطبيق بالذهب الخالص عيار 24، وهذه الأسعار الاسترشادية لبقية العيارات.',k_k:'العيار',k_pur:'نقاء الذهب',k_g:'سعر الجرام (USD)',
+ d_h:'حمّل التطبيق',d_p:'متاح لأجهزة أندرويد عبر متجر Google Play.',
+ d_play:'Google Play',d_play_p:'التثبيت الرسمي والتحديثات يتمّان عبر متجر Google Play فقط.',d_play_b:'افتح في Google Play',
+ d_soon:'قريباً',
+ d_note:'🔒 لا نوزّع ملفات APK خارج المتجر. ثبّت التطبيق وحدّثه من Google Play فقط، وتجنّب أي رابط تنزيل آخر.',
+ q_h:'الأسئلة الشائعة',q_search:'🔍 ابحث في الأسئلة…',q_none:'لا توجد نتائج مطابقة.',
+ faq:[
+  ['كيف أثبّت التطبيق وأحدّثه؟','التثبيت والتحديث يتمّان عبر متجر Google Play فقط. افتح صفحة التطبيق في المتجر واضغط «تثبيت» أو «تحديث». لا نوزّع ملفات APK خارج المتجر.'],
+  ['ما هو احفظ مالك؟','تطبيق للادّخار بالذهب: تتابع سعر الذهب العالمي لحظة بلحظة، وتشتري وتبيع وتحفظ ذهبك بالجرامات من هاتفك.'],
+  ['من أين تأتي أسعار الذهب؟','من مصادر السوق العالمي المباشرة: سعر الذهب الفوري (XAU/USD) مع مصدر احتياطي من بورصة Binance (عقد PAXG المدعوم بالذهب). تُحدَّث كل ثوانٍ ويُحوَّل السعر إلى الجرام وعملتك.'],
+  ['هل سعر التطبيق هو نفسه السعر العالمي؟','سعر الشراء = السعر العالمي + هامش، وسعر البيع = السعر العالمي − هامش. تحدد الإدارة الهامش ويظهر لك السعر النهائي بوضوح قبل تأكيد أي طلب.'],
+  ['ما العملات المدعومة؟','الجنيه السوداني (SDG) والدولار (USD) والريال السعودي (SAR) والدرهم الإماراتي (AED) والجنيه المصري (EGP). أسعار الصرف تحددها الإدارة وتُحدَّث بانتظام.'],
+  ['كيف أشتري الذهب؟','تحدد المبلغ أو عدد الجرامات، تختار مكان الحفظ ووسيلة الدفع، تحوّل المبلغ وترفع صورة الإيصال. بعد مراجعة الطلب تُضاف الجرامات إلى رصيدك.'],
+  ['كم تستغرق مراجعة الطلب؟','تتم المراجعة يدوياً من الإدارة وتصلك إشعارات فورية بالنتيجة. قد تختلف المدة حسب وقت الطلب وعدد الطلبات.'],
+  ['ما الفرق بين الخزنة والمحفظة؟','الخزنة الآمنة تحتفظ بذهبك ويمكن طلب سحبه فعلياً، والمحفظة رصيد رقمي مناسب للبيع السريع. يمكنك البيع من أيٍّ منهما.'],
+  ['كيف أبيع ذهبي؟','من تبويب «محفظتي» اختر «بيع»، حدد الجرامات والعملة وأدخل بيانات استلام المبلغ. بعد القبول يُخصم الرصيد ويُحوَّل لك المبلغ.'],
+  ['هل يمكنني سحب الذهب فعلياً؟','نعم من الخزنة الآمنة وفق حد أدنى تحدده الإدارة. سنتواصل معك لترتيب التسليم وأي رسوم تصنيع أو توصيل.'],
+  ['هل يوجد حد أدنى للشراء والبيع؟','نعم، تحددها الإدارة وتظهر لك عند إدخال الطلب.'],
+  ['هل يتغير السعر بين إدخال الطلب وإرساله؟','السعر النهائي يُحسب على الخادم لحظة الإرسال. إن تغيّر السعر العالمي بنسبة كبيرة سيُطلب منك مراجعة السعر الجديد وإعادة الإرسال.'],
+  ['هل بياناتي آمنة؟','نعم. تُحفظ على خدمات Firebase من Google بقواعد أمان تمنع تعديل الأرصدة من التطبيق؛ كل العمليات المالية تتم على الخادم بصلاحيات الإدارة فقط. راجع سياسة الخصوصية.'],
+  ['كيف أحذف حسابي؟','من التطبيق: حسابي ← حذف حسابي. يشترط ألا يكون لديك رصيد ذهب أو طلبات معلّقة. التفاصيل في صفحة سياسة الخصوصية.'],
+  ['هل التطبيق باللغة الإنجليزية؟','نعم، يدعم العربية والإنجليزية ويمكنك التبديل من شاشة الدخول أو من «حسابي».'],
+  ['هل الاستثمار في الذهب مضمون الربح؟','لا. أسعار الذهب ترتفع وتنخفض والتطبيق لا يقدّم نصيحة استثمارية. اتخذ قراراتك بوعي وبما تتحمل خسارته.'],
+  ['نسيت كلمة المرور، ماذا أفعل؟','من شاشة الدخول اكتب بريدك واضغط «نسيت كلمة المرور» لتصلك رسالة إعادة التعيين.']
+ ],
+ f_privacy:'سياسة الخصوصية والشروط',f_delete:'حذف الحساب',f_cp:'لوحة التحكم',
+ f_risk:'تنبيه: أسعار الذهب متقلبة والاستثمار فيه ينطوي على مخاطر. المحتوى للمعلومات ولا يُعد نصيحة مالية.'
+},
+en:{
+ skip:'Skip to content',brand:'Save Your Money',sub:'احفظ مالك',
+ nav_features:'Features',nav_how:'How it works',nav_faq:'FAQ',nav_download:'Download',
+ tag:'Save in gold with live prices from global markets. Buy with any amount, keep your gold in the secure vault, and sell whenever you want.',
+ chips:['📈 Live prices','🛡️ Secure vault','💱 SDG · USD · SAR · AED · EGP','🌐 Arabic & English','🔔 Instant alerts'],
+ cta_dl:'⬇ Download the app',cta_more:'Learn more',
+ t_title:'Live global gold price',t_oz:'Ounce (XAU/USD)',t_24:'24K per gram (USD)',t_21:'21K per gram (USD)',t_18:'18K per gram (USD)',
+ calc_l:'Grams I get for',t_note:'Reference prices of the global market (without the app margin). Actual buy/sell prices inside the app include a margin set by the admin and are shown in your currency.',
+ live:'LIVE',offline:'Connection unstable',
+ f_h:'Why Save Your Money?',f_p:'Everything you need to save your gold with confidence, from your phone.',
+ feats:[
+  ['📈','Live global prices','The global ounce price is fetched in real time and converted to price per gram in your currency: SDG, USD, SAR, AED or EGP.'],
+  ['🪙','Buy with any amount','Enter an amount or a number of grams and see the exact gold you get before confirming. Clear and transparent pricing.'],
+  ['🛡️','Secure vault & wallet','Keep your gold in a secure vault that supports physical withdrawal, or in your digital wallet for quick selling.'],
+  ['🧾','Bank transfer with receipt','Transfer to the platform account and attach the receipt photo. Your balance updates once your order is confirmed.'],
+  ['💰','Sell anytime','Turn your balance into cash at the current sell price and receive it in your bank account or wallet.'],
+  ['🚚','Physical withdrawal','Request delivery of your gold as physical bars from the vault, subject to minimums and delivery terms.'],
+  ['🔔','Instant notifications','Know the moment your order is approved, or when the admin leaves a note, via phone notifications.'],
+  ['🌐','Arabic & English','A complete interface in both languages with the right text direction. Switch anytime.'],
+  ['🔐','Your account is protected','Sign in with email or Google, with strict rules that prevent any balance changes from the device.']
+ ],
+ h_h:'Get started in 4 steps',
+ steps:[['Create your account','Sign up with email or Google and complete your details.'],['Choose what to buy','Pick the currency, amount or grams, and where to keep it.'],['Transfer & attach receipt','Transfer to one of the platform accounts and upload the receipt photo.'],['Receive your gold','After review, the gold appears in your balance and you get a notification.']],
+ k_h:'Karats & prices',k_p:'Trading in the app is pure 24K gold; these are indicative prices for other karats.',k_k:'Karat',k_pur:'Gold purity',k_g:'Price per gram (USD)',
+ d_h:'Download the app',d_p:'Available for Android on Google Play.',
+ d_play:'Google Play',d_play_p:'Official installation and updates are delivered through Google Play only.',d_play_b:'Open in Google Play',
+ d_soon:'Coming soon',
+ d_note:'🔒 We do not distribute APK files outside the store. Install and update the app from Google Play only, and avoid any other download link.',
+ q_h:'Frequently asked questions',q_search:'🔍 Search the questions…',q_none:'No matching results.',
+ faq:[
+  ['How do I install and update the app?','Installation and updates are delivered through Google Play only. Open the app page in the store and tap Install or Update. We do not distribute APK files outside the store.'],
+  ['What is Save Your Money?','A gold-saving app: follow the global gold price live, then buy, sell and keep your gold in grams from your phone.'],
+  ['Where do the gold prices come from?','From live global market sources: the spot gold price (XAU/USD) with a fallback from the Binance exchange (the gold-backed PAXG contract). Prices refresh every few seconds and are converted to per-gram prices in your currency.'],
+  ['Is the app price the same as the global price?','Buy price = global price + margin; sell price = global price − margin. The admin sets the margin and you always see the final price before confirming any order.'],
+  ['Which currencies are supported?','Sudanese pound (SDG), US dollar (USD), Saudi riyal (SAR), UAE dirham (AED) and Egyptian pound (EGP). Exchange rates are set by the admin and updated regularly.'],
+  ['How do I buy gold?','Choose an amount or grams, pick where to keep it and a payment method, transfer the money and upload the receipt photo. After review, the grams are added to your balance.'],
+  ['How long does review take?','Orders are reviewed manually by the admin and you get an instant notification with the result. Timing may vary with the time of day and order volume.'],
+  ['What is the difference between the vault and the wallet?','The secure vault keeps your gold and supports physical withdrawal; the wallet is a digital balance suited to quick selling. You can sell from either.'],
+  ['How do I sell my gold?','From the “Wallet” tab choose “Sell”, enter the grams and currency and your payout details. After approval, your balance is deducted and the money is transferred to you.'],
+  ['Can I withdraw physical gold?','Yes, from the secure vault, subject to a minimum set by the admin. We will contact you to arrange delivery and any minting or delivery fees.'],
+  ['Are there minimums for buying and selling?','Yes. They are set by the admin and shown when you enter an order.'],
+  ['Can the price change between entering and sending an order?','The final price is calculated on the server when you send the order. If the global price moved significantly, you will be asked to review the new price and resend.'],
+  ['Is my data safe?','Yes. It is stored on Google Firebase with security rules that prevent balance changes from the app; all financial operations run server-side with admin permissions only. See the privacy policy.'],
+  ['How do I delete my account?','In the app: My account → Delete my account. You must have no gold balance or pending orders. Details are on the privacy policy page.'],
+  ['Is the app available in English?','Yes, it supports Arabic and English. Switch from the sign-in screen or from “My account”.'],
+  ['Is profit from gold guaranteed?','No. Gold prices go up and down and the app does not provide investment advice. Decide carefully and only with money you can afford to lose.'],
+  ['I forgot my password. What now?','On the sign-in screen enter your email and tap “Forgot password” to receive a reset email.']
+ ],
+ f_privacy:'Privacy policy & terms',f_delete:'Delete account',f_cp:'Control panel',
+ f_risk:'Notice: gold prices are volatile and investing involves risk. Content is informational and not financial advice.'
+}};
+
+let lang=localStorage.getItem('sym_lang')||((navigator.language||'ar').toLowerCase().startsWith('ar')?'ar':'en');
+if(location.hash==='#en')lang='en';
+const $=s=>document.querySelector(s),t=k=>D[lang][k];
+let price=null,chg=null;
+const KARATS=[[24,'99.9%'],[22,'91.6%'],[21,'87.5%'],[18,'75.0%'],[14,'58.3%']];
+const fmt=(n,d=2)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+
+function renderStatic(){
+  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(v!==undefined)e.textContent=v});
+  document.querySelectorAll('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));
+  $('#langBtn').textContent=lang==='ar'?'English':'العربية';
+  document.title=lang==='ar'?'احفظ مالك | Save Your Money — ادّخر بالذهب بأسعار حيّة':'Save Your Money | احفظ مالك — Save in gold with live prices';
+  $('#chips').innerHTML=t('chips').map(c=>`<span class="chip">${c}</span>`).join('');
+  $('#fgrid').innerHTML=t('feats').map(f=>`<div class="card feat reveal"><div class="ico">${f[0]}</div><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
+  $('#steps').innerHTML=t('steps').map((s,i)=>`<div class="step reveal"><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+  renderFaq();renderPrices();renderDownloads();observe();
+}
+function renderFaq(){
+  const q=($('#faqSearch').value||'').trim().toLowerCase();
+  const items=t('faq').filter(x=>!q||(x[0]+' '+x[1]).toLowerCase().includes(q));
+  $('#faqList').innerHTML=items.map(x=>`<details><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('');
+  $('#faqNone').hidden=items.length>0;
+}
+function renderPrices(){
+  const g=price?price/31.1034768:null;
+  $('#p_oz').textContent=price?'$'+fmt(price):'—';
+  [24,21,18].forEach(k=>$('#p_'+k).textContent=g?'$'+fmt(g*k/24):'—');
+  $('#ktb').innerHTML=KARATS.map(k=>`<tr><td>${lang==='ar'?'عيار':''} ${k[0]}${lang==='en'?'K':''}</td><td>${k[1]}</td><td>${g?'$'+fmt(g*k[0]/24):'—'}</td></tr>`).join('');
+  const dot=$('#tdot'),c=$('#tchg');
+  dot.className='dot'+(price?' on':'');
+  c.className='chg'+(chg==null?'':chg>=0?' up':' down');
+  c.textContent=price?(t('live')+(chg==null?'':'  '+(chg>=0?'▲ ':'▼ ')+Math.abs(chg).toFixed(2)+'% 24h')):t('offline');
+  const usd=parseFloat($('#calcIn').value);
+  $('#calcOut').textContent=(g&&usd>0)?fmt(usd/g,3)+(lang==='ar'?' جم':' g')+' (24K)':'—';
+}
+async function getJson(u){const c=new AbortController(),to=setTimeout(()=>c.abort(),7000);try{const r=await fetch(u,{signal:c.signal});if(!r.ok)throw 0;return await r.json()}finally{clearTimeout(to)}}
+async function poll(){
+  let p=null;
+  try{const j=await getJson('https://api.gold-api.com/price/XAU');if(j.price>100)p=j.price}catch(e){}
+  if(!p){for(const h of ['https://data-api.binance.vision','https://api.binance.com']){try{const j=await getJson(h+'/api/v3/ticker/price?symbol=PAXGUSDT');const v=parseFloat(j.price);if(v>100){p=v;break}}catch(e){}}}
+  if(p)price=p;else if(!price)price=null;
+  renderPrices();
+}
+async function pollChange(){
+  for(const h of ['https://data-api.binance.vision','https://api.binance.com']){
+    try{const j=await getJson(h+'/api/v3/ticker/24hr?symbol=PAXGUSDT');chg=parseFloat(j.priceChangePercent);renderPrices();return}catch(e){}
+  }
+}
+async function renderDownloads(){
+  $('#dlgrid').innerHTML=`<div class="card wide reveal"><div class="info"><h3>▶ ${t('d_play')}</h3><p>${t('d_play_p')}</p></div><a class="btn gold" href="${PLAY}" target="_blank" rel="noopener">${t('d_play_b')}</a></div>`;
+  observe();
+}
+let io;
+function observe(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));return}
+  io=io||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal:not(.in)').forEach(e=>io.observe(e));
+}
+async function loadAnnouncement(){
+  try{
+    const j=await getJson(`https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents/public/site`);
+    const f=j.fields||{};const v=k=>f[k]&&f[k].stringValue||'';
+    const txt=lang==='ar'?(v('announcementAr')||v('announcementEn')):(v('announcementEn')||v('announcementAr'));
+    const a=$('#ann');if(txt){a.textContent=txt;a.hidden=false}
+  }catch(e){}
+}
+$('#langBtn').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';localStorage.setItem('sym_lang',lang);renderStatic();loadAnnouncement()});
+$('#faqSearch').addEventListener('input',renderFaq);
+$('#calcIn').addEventListener('input',renderPrices);
+$('#yr').textContent=new Date().getFullYear();
+renderStatic();loadAnnouncement();poll();pollChange();
+setInterval(poll,10000);setInterval(pollChange,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
+</script>
+</body>
+</html>
